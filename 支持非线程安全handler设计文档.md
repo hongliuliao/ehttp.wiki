@@ -25,4 +25,4 @@ public class UserController {
   * 增加handler的实例管理: 使用工厂模式管理实例, 并且自动绑定到线程中, 以便实现线程安全.
   * 增加handler的函数管理: 对handler的类成员函数进行映射.
 4. 参考文档
-  * https://blog.csdn.net/ym19860303/article/details/8586971
+  * https://en.cppreference.com/w/cpp/utility/functional/bind
