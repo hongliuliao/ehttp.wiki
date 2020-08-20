@@ -23,6 +23,6 @@ public class UserController {
   * 缺少注解&反射机制: 所以, 不方便对某个类的某个函数进行url的配置
 3. 解决方案
   * 增加handler的实例管理: 使用工厂模式管理实例, 并且自动绑定到线程中, 以便实现线程安全.
-  * 增加handler的函数管理: 对handler的类成员函数进行映射.
+  * 增加handler的函数管理: 对handler的类成员函数进行映射, 实现这个似乎需要使用C++11.
 4. 参考文档
   * https://en.cppreference.com/w/cpp/utility/functional/bind
