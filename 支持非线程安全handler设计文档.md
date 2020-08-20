@@ -20,6 +20,9 @@ public class UserController {
 ```
 这种方式在c++有两种问题
   * 缺少容器管理以及线程安全生态: springmvc的实例管理是基于spring的, 默认是单例模式, 而且spring中管理的实例大多是线程安全的
-  * 缺少注解&反射机制: 无法针对某个类的某个方法进行url的配置
+  * 缺少注解&反射机制: 所以, 不方便对某个类的某个函数进行url的配置
 3. 解决方案
+  * 增加handler的实例管理: 使用工厂模式管理实例, 并且自动绑定到线程中, 以便实现线程安全.
+  * 增加handler的函数管理: 对handler的类成员函数进行映射.
 4. 参考文档
+  * https://blog.csdn.net/ym19860303/article/details/8586971
