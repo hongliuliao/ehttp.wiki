@@ -21,8 +21,10 @@ public class UserController {
 这种方式在c++有两种问题
   * 缺少容器管理以及线程安全生态: springmvc的实例管理是基于spring的, 默认是单例模式, 而且spring中管理的实例大多是线程安全的
   * 缺少注解&反射机制: 所以, 不方便对某个类的某个函数进行url的配置
-3. 解决方案
+3. 解决方案1
   * 增加handler的实例管理: 使用工厂模式管理实例, 并且自动绑定到线程中, 以便实现线程安全.
   * 增加handler的函数管理: 对handler的类成员函数进行映射, 实现这个似乎需要使用C++11.
-4. 参考文档
+4. 解决方案2
+  * 使用对象池的方式进行管理
+5. 参考文档
   * https://en.cppreference.com/w/cpp/utility/functional/bind
